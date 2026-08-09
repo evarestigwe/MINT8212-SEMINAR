@@ -33,6 +33,7 @@ Kubernetes can restart failed containers, and monitoring platforms can alert whe
 - **Random Forest** performs supervised classification of known operational conditions and focused prediction of failure within a 60-minute horizon.
 - **Isolation Forest** learns healthy behaviour without failure labels and detects deviations that may provide an earlier warning.
 - **Kubernetes-native evidence**—events, readiness, restarts, termination reasons, resource metrics, and workload results—remains the deterministic source for confirmation and operational governance.
+- **Screenshots evidence
 
 The models perform different tasks. Their metrics are reported separately and are not averaged into a single performance score.
 
@@ -1350,5 +1351,6 @@ Add the licence approved for the project before public release. The MIT Licence 
  # #   S c r e e n s h o t s 
  
  ! [ e x p e r i m e n t   S c r e e n s h o t ] ( a s s e t s / s c r e e n s h o t s / s c r e e n s h o t 1 . p n g ) 
- ! [ e v i d e n c e ] ( a s s e t s / s c r e e n s h o t s / e v i d e n c e . p n g )  
+ ! [ e v i d e n c e ] ( a s s e t s / s c r e e n s h o t s / e v i d e n c e . p n g ) 
+ 
  
