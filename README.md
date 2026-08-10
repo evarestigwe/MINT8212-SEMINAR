@@ -1335,15 +1335,3 @@ July 2026
 ## Licence
 
 No reusable licence is granted until a licence file is added. Confirm institutional and dataset requirements before selecting an open-source licence.
-
-## Author
-
-    **OKOROWU EVAREST IGWE**  
-    MIT 8212 SEMINAR  
-    MIVA OPEN UNIVERSITY OF NIGERIA  
-    JULY 2026
-
-## Licence
-
-Add the licence approved for the project before public release. The MIT Licence is a common option for reusable source code, but dataset and institutional requirements should be confirmed separately.
-
